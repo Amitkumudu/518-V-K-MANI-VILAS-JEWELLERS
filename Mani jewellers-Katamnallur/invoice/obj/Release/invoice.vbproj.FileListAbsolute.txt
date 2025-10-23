@@ -1,0 +1,365 @@
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\invoice.pdb
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\stdole.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.application
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.exe
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.xml
+D:\ASTERIX\invoice\GST_INVOICE\Mani jewellers\invoice\obj\Release\invoice.pdb
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.exe
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.xml
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.pdb
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\invoice.application
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\invoice.exe
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\invoice.pdb
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\invoice.xml
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\stdole.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\ASTERIX\invoice\CROSS_TAB\Mani jewellers\invoice\obj\Release\invoice.application
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.exe
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.xml
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.pdb
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.application
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.exe
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.pdb
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.xml
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\stdole.dll
+D:\NEW invoice\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.application
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.exe
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.xml
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.pdb
+D:\Downloads\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+D:\Downloads\Mani jewellers\invoice\bin\Release\invoice.application
+D:\Downloads\Mani jewellers\invoice\bin\Release\invoice.exe
+D:\Downloads\Mani jewellers\invoice\bin\Release\invoice.pdb
+D:\Downloads\Mani jewellers\invoice\bin\Release\invoice.xml
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\stdole.dll
+D:\Downloads\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+D:\Downloads\Mani jewellers\invoice\obj\Release\invoice.application
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.exe
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.xml
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.pdb
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.application
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.exe
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.pdb
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\invoice.xml
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\stdole.dll
+E:\NEW invoice\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\NEW invoice\Mani jewellers\invoice\obj\Release\invoice.application
+E:\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.exe
+E:\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.xml
+E:\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.pdb
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.exe
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.xml
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.pdb
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\invoice.application
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\invoice.exe
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\invoice.pdb
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\invoice.xml
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\stdole.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\mani and sons\Mani jewellers\invoice\obj\Release\invoice.application
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.exe
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.xml
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.pdb
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\invoice.application
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\invoice.exe
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\invoice.pdb
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\invoice.xml
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\FlashControlV71.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\stdole.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.Form1.resources
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.Resources.resources
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\MANI JEWELLS\mani and sons\Mani jewellers\invoice\obj\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers\invoice\obj\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\mani and sons\mani and sons\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.xml
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.pdb
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe.manifest
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.application
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.pdb
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.xml
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\FlashControlV71.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\stdole.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Form1.resources
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Resources.resources
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe.manifest
+E:\INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\SHARMILA INVOICES\SHARMILA INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\SHARMILA INVOICES\SHARMILA INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\SHARMILA INVOICES\SHARMILA INVOICES\Mani jewellers-Katamnallur (1)\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.pdb
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe.manifest
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.application
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.pdb
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.xml
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Shared.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\FlashControlV71.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\stdole.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\ShockwaveFlashObjects.dll
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Form1.resources
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Resources.resources
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe.manifest
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.application
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.xml
+H:\145-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\518-Mani jewellers-Katamnallur\518-Mani jewellers-Katamnallur\Mani jewellers-Katamnallur\invoice\obj\Release\invoice.application
